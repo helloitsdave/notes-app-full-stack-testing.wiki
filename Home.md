@@ -3,6 +3,6 @@ Welcome to the notes-app-full-stack-testing wiki!
 Todo list
 
 1. Implement Authentication
-2. Deploy FE + BE to Cloud (possibly Netlify) 
+2. Deploy FE + BE to Cloud - Done. Deployed to render.com ✅
 3. Implement Contract Tests (pact)
 4. Example of 3rd Party API Integration
